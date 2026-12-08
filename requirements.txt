@@ -1,1 +1,5 @@
 fastmcp
+google-genai
+mcp[cli]
+pydantic
+python-dotenv
